@@ -1,7 +1,7 @@
 //to recieve events
 
-const socket = io("http://localhost:3000");
-// const socket = io("https://4m0cbtgg-3000.inc1.devtunnels.ms/");
+// const socket = io("http://localhost:3000");
+const socket = io("https://qgqdnv86-3000.inc1.devtunnels.ms/");
 
 const roomId = prompt("Enter Room ID to join:");
 // const roomId=12345;

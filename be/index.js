@@ -17,7 +17,7 @@ const io = new Server(server, {
 
 
 app.get("/", (req, res) => {
-  res.send("Server is running");
+  res.send("snskfj is running");
 });
 
 const users={}; //username rkhnge
